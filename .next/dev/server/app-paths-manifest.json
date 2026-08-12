@@ -1,0 +1,9 @@
+{
+  "/categories/page": "app/categories/page.js",
+  "/courses/[id]/page": "app/courses/[id]/page.js",
+  "/courses/page": "app/courses/page.js",
+  "/enrollments/page": "app/enrollments/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/reviews/page": "app/reviews/page.js"
+}
